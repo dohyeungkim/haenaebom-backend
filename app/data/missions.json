@@ -1,0 +1,715 @@
+{
+  "_comment": "교육용 미션. 영어 제목·문장은 \"en\"에 둔다. goal.points(true 적립해야 함 / false 적립하지 않아야 함)와 goal.payment_method(card/qr)는 조건이 있을 때만 적는다. 레벨 순서대로 이어진다(다음 미션 = 바로 아래). goal.items의 options에는 미션에서 꼭 맞춰야 하는 옵션만 적는다. 온도처럼 반드시 골라야 하는 옵션은 미션 문장에도 꼭 넣는다(정하지 않으면 시범이 옵션을 고르지 않아 담기가 막힌다).",
+  "missions": [
+    {
+      "id": "m1",
+      "level": 1,
+      "title": "아이스 아메리카노 1잔",
+      "instruction": "차가운 아메리카노 한 잔을 주문해 보세요.",
+      "en": {
+        "title": "1 Iced Americano",
+        "instruction": "Order one iced Americano."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "americano",
+            "quantity": 1,
+            "options": {
+              "temp": "ice"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "level": 1,
+      "title": "따뜻한 카페라떼 2잔",
+      "instruction": "따뜻한 카페라떼 두 잔을 주문해 보세요.",
+      "en": {
+        "title": "2 Hot Café Lattes",
+        "instruction": "Order two hot café lattes."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "cafe_latte",
+            "quantity": 2,
+            "options": {
+              "temp": "hot"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "m6",
+      "level": 1,
+      "title": "캐모마일 차 1잔",
+      "instruction": "'차' 메뉴에서 따뜻한 캐모마일 차 한 잔을 주문해 보세요.",
+      "en": {
+        "title": "1 Chamomile Tea",
+        "instruction": "From the 'Tea' menu, order one hot chamomile tea."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "chamomile",
+            "quantity": 1,
+            "options": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "m7",
+      "level": 1,
+      "title": "레몬에이드 1잔",
+      "instruction": "'음료' 메뉴에서 시원한 레몬에이드 한 잔을 주문해 보세요.",
+      "en": {
+        "title": "1 Lemonade",
+        "instruction": "From the 'Drinks' menu, order one cold lemonade."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "lemonade",
+            "quantity": 1,
+            "options": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "m8",
+      "level": 1,
+      "title": "따뜻한 디카페인 커피 1잔",
+      "instruction": "저녁에 잠을 설치지 않도록, 따뜻한 디카페인 아메리카노 한 잔을 주문해 보세요.",
+      "en": {
+        "title": "1 Hot Decaf Coffee",
+        "instruction": "So you can sleep well tonight, order one hot decaf Americano."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "decaf_americano",
+            "quantity": 1,
+            "options": {
+              "temp": "hot"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "m16",
+      "level": 1,
+      "title": "마들렌 1개",
+      "instruction": "'디저트' 메뉴에서 마들렌 한 개를 주문해 보세요.",
+      "en": {
+        "title": "1 Madeleine",
+        "instruction": "From the 'Desserts' menu, order one madeleine."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "madeleine",
+            "quantity": 1,
+            "options": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "level": 2,
+      "title": "딸기라떼 1잔 포장",
+      "instruction": "손주에게 줄 딸기라떼 한 잔을 포장으로 주문해 보세요.",
+      "en": {
+        "title": "1 Strawberry Latte to Go",
+        "instruction": "Order one strawberry latte to take out for your grandchild."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "strawberry_latte",
+            "quantity": 1,
+            "options": {}
+          }
+        ],
+        "dine_option": "takeout"
+      }
+    },
+    {
+      "id": "m4",
+      "level": 2,
+      "title": "덜 단 바닐라라떼",
+      "instruction": "차가운 바닐라라떼 한 잔을 덜 달게 주문해 보세요.",
+      "en": {
+        "title": "Less Sweet Vanilla Latte",
+        "instruction": "Order one iced vanilla latte, less sweet."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "vanilla_latte",
+            "quantity": 1,
+            "options": {
+              "temp": "ice",
+              "sweetness": "less"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "m9",
+      "level": 2,
+      "title": "아이스 녹차라떼 3잔",
+      "instruction": "친구들과 함께 마실 차가운 녹차라떼 세 잔을 주문해 보세요.",
+      "en": {
+        "title": "3 Iced Green Tea Lattes",
+        "instruction": "Order three iced green tea lattes to share with friends."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "green_tea_latte",
+            "quantity": 3,
+            "options": {
+              "temp": "ice"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "level": 2,
+      "title": "따뜻한 아메리카노 2잔 포장",
+      "instruction": "따뜻한 아메리카노 두 잔을 포장으로 주문해 보세요.",
+      "en": {
+        "title": "2 Hot Americanos to Go",
+        "instruction": "Order two hot Americanos to take out."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "americano",
+            "quantity": 2,
+            "options": {
+              "temp": "hot"
+            }
+          }
+        ],
+        "dine_option": "takeout"
+      }
+    },
+    {
+      "id": "m11",
+      "level": 2,
+      "title": "덜 단 녹차라떼, 매장에서",
+      "instruction": "따뜻한 녹차라떼 한 잔을 덜 달게, 매장에서 먹고 가는 것으로 주문해 보세요.",
+      "en": {
+        "title": "Less Sweet Green Tea Latte, Eat Here",
+        "instruction": "Order one hot green tea latte, less sweet, to eat here."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "green_tea_latte",
+            "quantity": 1,
+            "options": {
+              "temp": "hot",
+              "sweetness": "less"
+            }
+          }
+        ],
+        "dine_option": "dine_in"
+      }
+    },
+    {
+      "id": "m17",
+      "level": 2,
+      "title": "오트 우유로 큰 카페라떼",
+      "instruction": "따뜻한 카페라떼 한 잔을 오트 우유로, 큰 컵(라지)으로 주문해 보세요.",
+      "en": {
+        "title": "Large Café Latte with Oat Milk",
+        "instruction": "Order one hot café latte with oat milk in a large cup."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "cafe_latte",
+            "quantity": 1,
+            "options": {
+              "temp": "hot",
+              "milk": "oat",
+              "size": "large"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "m18",
+      "level": 2,
+      "title": "아메리카노와 쿠키, 포인트 적립",
+      "instruction": "차가운 아메리카노 한 잔과 초코 쿠키 한 개를 주문하고, 휴대폰 번호로 포인트를 적립해 보세요.",
+      "en": {
+        "title": "Americano and Cookie, Save Points",
+        "instruction": "Order one iced Americano and one chocolate chip cookie, and save points with your phone number."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "americano",
+            "quantity": 1,
+            "options": {
+              "temp": "ice"
+            }
+          },
+          {
+            "menu_id": "choco_cookie",
+            "quantity": 1,
+            "options": {}
+          }
+        ],
+        "points": true
+      }
+    },
+    {
+      "id": "m5",
+      "level": 3,
+      "title": "두 가지 음료 함께 주문",
+      "instruction": "따뜻한 아메리카노 한 잔과 레몬에이드 두 잔을 매장에서 먹고 가는 것으로 주문해 보세요.",
+      "en": {
+        "title": "Two Kinds of Drinks",
+        "instruction": "Order one hot Americano and two lemonades to eat here."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "americano",
+            "quantity": 1,
+            "options": {
+              "temp": "hot"
+            }
+          },
+          {
+            "menu_id": "lemonade",
+            "quantity": 2,
+            "options": {}
+          }
+        ],
+        "dine_option": "dine_in"
+      }
+    },
+    {
+      "id": "m12",
+      "level": 3,
+      "title": "라떼 따뜻하게 하나, 차갑게 하나",
+      "instruction": "카페라떼 두 잔을 주문해 보세요. 한 잔은 따뜻하게, 한 잔은 차갑게 드릴게요.",
+      "en": {
+        "title": "One Hot Latte, One Iced Latte",
+        "instruction": "Order two café lattes: one hot and one iced."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "cafe_latte",
+            "quantity": 1,
+            "options": {
+              "temp": "hot"
+            }
+          },
+          {
+            "menu_id": "cafe_latte",
+            "quantity": 1,
+            "options": {
+              "temp": "ice"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "m13",
+      "level": 3,
+      "title": "가족 음료 세 잔 포장",
+      "instruction": "가족 음료를 포장해 가요. 차가운 아메리카노 한 잔, 딸기라떼 한 잔, 캐모마일 차 한 잔을 주문해 보세요.",
+      "en": {
+        "title": "Three Drinks for the Family, to Go",
+        "instruction": "You're taking drinks home for the family. Order one iced Americano, one strawberry latte, and one chamomile tea."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "americano",
+            "quantity": 1,
+            "options": {
+              "temp": "ice"
+            }
+          },
+          {
+            "menu_id": "strawberry_latte",
+            "quantity": 1,
+            "options": {}
+          },
+          {
+            "menu_id": "chamomile",
+            "quantity": 1,
+            "options": {}
+          }
+        ],
+        "dine_option": "takeout"
+      }
+    },
+    {
+      "id": "m14",
+      "level": 3,
+      "title": "친구와 커피 모임",
+      "instruction": "매장에서 친구와 마셔요. 차가운 바닐라라떼 두 잔은 덜 달게, 그리고 따뜻한 디카페인 아메리카노 한 잔을 주문해 보세요.",
+      "en": {
+        "title": "Coffee with Friends",
+        "instruction": "You're having coffee here with friends. Order two iced vanilla lattes, less sweet, and one hot decaf Americano."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "vanilla_latte",
+            "quantity": 2,
+            "options": {
+              "temp": "ice",
+              "sweetness": "less"
+            }
+          },
+          {
+            "menu_id": "decaf_americano",
+            "quantity": 1,
+            "options": {
+              "temp": "hot"
+            }
+          }
+        ],
+        "dine_option": "dine_in"
+      }
+    },
+    {
+      "id": "m15",
+      "level": 3,
+      "title": "모임 음료 한꺼번에 포장",
+      "instruction": "모임 음료를 포장해 가요. 덜 단 레몬에이드 두 잔, 차가운 녹차라떼 한 잔, 따뜻한 카페라떼 한 잔을 주문해 보세요.",
+      "en": {
+        "title": "Drinks for a Group, to Go",
+        "instruction": "You're taking drinks out for a group. Order two less sweet lemonades, one iced green tea latte, and one hot café latte."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "lemonade",
+            "quantity": 2,
+            "options": {
+              "sweetness": "less"
+            }
+          },
+          {
+            "menu_id": "green_tea_latte",
+            "quantity": 1,
+            "options": {
+              "temp": "ice"
+            }
+          },
+          {
+            "menu_id": "cafe_latte",
+            "quantity": 1,
+            "options": {
+              "temp": "hot"
+            }
+          }
+        ],
+        "dine_option": "takeout"
+      }
+    },
+    {
+      "id": "m19",
+      "level": 3,
+      "title": "케이크와 라떼 포장, 간편결제",
+      "instruction": "딸기라떼 한 잔과 치즈 케이크 한 개를 포장으로 주문하고, 휴대폰 간편결제로 결제해 보세요.",
+      "en": {
+        "title": "Cake and Latte to Go, Mobile Pay",
+        "instruction": "Order one strawberry latte and one cheesecake to take out, and pay with mobile pay."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "strawberry_latte",
+            "quantity": 1,
+            "options": {}
+          },
+          {
+            "menu_id": "cheesecake",
+            "quantity": 1,
+            "options": {}
+          }
+        ],
+        "dine_option": "takeout",
+        "payment_method": "qr"
+      }
+    },
+    {
+      "id": "m20",
+      "level": 3,
+      "title": "데운 크루아상과 디카페인 커피",
+      "instruction": "매장에서 먹어요. 따뜻한 디카페인 아메리카노 두 잔과 따뜻하게 데운 크루아상 한 개를 주문해 보세요. 포인트는 적립하지 않고, 간편결제로 결제해요.",
+      "en": {
+        "title": "Warm Croissant and Decaf Coffee",
+        "instruction": "You're eating here. Order two hot decaf Americanos and one warmed-up croissant. Don't save points, and pay with mobile pay."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "decaf_americano",
+            "quantity": 2,
+            "options": {
+              "temp": "hot"
+            }
+          },
+          {
+            "menu_id": "croissant",
+            "quantity": 1,
+            "options": {
+              "warm": "yes"
+            }
+          }
+        ],
+        "dine_option": "dine_in",
+        "points": false,
+        "payment_method": "qr"
+      }
+    },
+    {
+      "id": "m21",
+      "level": 4,
+      "title": "진한 아메리카노 큰 컵 포장",
+      "instruction": "차가운 아메리카노 한 잔을 큰 컵(라지)에 샷을 추가해서 진하게, 포장으로 주문해 보세요. 결제는 카드로 해요.",
+      "en": {
+        "title": "Large Strong Americano to Go",
+        "instruction": "Order one iced Americano in a large cup with an extra shot, to take out. Pay by card."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "americano",
+            "quantity": 1,
+            "options": {
+              "temp": "ice",
+              "size": "large",
+              "shot": "extra"
+            }
+          }
+        ],
+        "dine_option": "takeout",
+        "payment_method": "card"
+      }
+    },
+    {
+      "id": "m22",
+      "level": 4,
+      "title": "오트 우유 바닐라라떼와 데운 쿠키",
+      "instruction": "매장에서 먹어요. 따뜻한 바닐라라떼 한 잔을 오트 우유로 덜 달게, 그리고 따뜻하게 데운 초코 쿠키 두 개를 주문해 보세요. 포인트도 적립해요.",
+      "en": {
+        "title": "Oat Milk Vanilla Latte and Warm Cookies",
+        "instruction": "You're eating here. Order one hot vanilla latte with oat milk, less sweet, and two warmed-up chocolate chip cookies. Save points too."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "vanilla_latte",
+            "quantity": 1,
+            "options": {
+              "temp": "hot",
+              "milk": "oat",
+              "sweetness": "less"
+            }
+          },
+          {
+            "menu_id": "choco_cookie",
+            "quantity": 2,
+            "options": {
+              "warm": "yes"
+            }
+          }
+        ],
+        "dine_option": "dine_in",
+        "points": true
+      }
+    },
+    {
+      "id": "m23",
+      "level": 4,
+      "title": "꿀 넣은 캐모마일과 마들렌 포장",
+      "instruction": "캐모마일 차 두 잔에 꿀을 추가하고, 마들렌 두 개도 함께 포장으로 주문해 보세요. 결제는 간편결제로 해요.",
+      "en": {
+        "title": "Chamomile with Honey and Madeleines to Go",
+        "instruction": "Order two chamomile teas with honey and two madeleines, to take out. Pay with mobile pay."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "chamomile",
+            "quantity": 2,
+            "options": {
+              "honey": "add"
+            }
+          },
+          {
+            "menu_id": "madeleine",
+            "quantity": 2,
+            "options": {}
+          }
+        ],
+        "dine_option": "takeout",
+        "payment_method": "qr"
+      }
+    },
+    {
+      "id": "m24",
+      "level": 5,
+      "title": "가족 주문 한꺼번에",
+      "instruction": "가족과 매장에서 먹어요. 차가운 아메리카노 두 잔은 큰 컵으로, 따뜻한 카페라떼 한 잔은 저지방 우유로, 덜 단 딸기라떼 한 잔, 그리고 치즈 케이크 두 개를 주문해 보세요. 포인트를 적립하고 카드로 결제해요.",
+      "en": {
+        "title": "A Family Order All at Once",
+        "instruction": "You're eating here with your family. Order two iced Americanos in large cups, one hot café latte with low-fat milk, one less sweet strawberry latte, and two cheesecakes. Save points and pay by card."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "americano",
+            "quantity": 2,
+            "options": {
+              "temp": "ice",
+              "size": "large"
+            }
+          },
+          {
+            "menu_id": "cafe_latte",
+            "quantity": 1,
+            "options": {
+              "temp": "hot",
+              "milk": "lowfat"
+            }
+          },
+          {
+            "menu_id": "strawberry_latte",
+            "quantity": 1,
+            "options": {
+              "sweetness": "less"
+            }
+          },
+          {
+            "menu_id": "cheesecake",
+            "quantity": 2,
+            "options": {}
+          }
+        ],
+        "dine_option": "dine_in",
+        "points": true,
+        "payment_method": "card"
+      }
+    },
+    {
+      "id": "m25",
+      "level": 5,
+      "title": "취향이 다른 라떼 세 잔",
+      "instruction": "포장해 가요. 카페라떼 세 잔을 취향대로 주문해 보세요. 한 잔은 따뜻하게, 한 잔은 차갑게 오트 우유로, 한 잔은 차갑게 헤이즐넛 시럽을 넣어서요. 따뜻하게 데운 크루아상 한 개도 함께요. 포인트는 적립하지 않고 간편결제로 결제해요.",
+      "en": {
+        "title": "Three Lattes, Three Tastes",
+        "instruction": "You're taking it out. Order three café lattes: one hot, one iced with oat milk, and one iced with hazelnut syrup. Add one warmed-up croissant. Don't save points, and pay with mobile pay."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "cafe_latte",
+            "quantity": 1,
+            "options": {
+              "temp": "hot"
+            }
+          },
+          {
+            "menu_id": "cafe_latte",
+            "quantity": 1,
+            "options": {
+              "temp": "ice",
+              "milk": "oat"
+            }
+          },
+          {
+            "menu_id": "cafe_latte",
+            "quantity": 1,
+            "options": {
+              "temp": "ice",
+              "syrup": "hazelnut"
+            }
+          },
+          {
+            "menu_id": "croissant",
+            "quantity": 1,
+            "options": {
+              "warm": "yes"
+            }
+          }
+        ],
+        "dine_option": "takeout",
+        "points": false,
+        "payment_method": "qr"
+      }
+    },
+    {
+      "id": "m26",
+      "level": 5,
+      "title": "모임 음료와 간식 큰 주문",
+      "instruction": "모임 음료와 간식을 포장해 가요. 차가운 녹차라떼 세 잔은 덜 달게, 레몬에이드 두 잔은 큰 컵으로, 따뜻한 디카페인 아메리카노 한 잔은 연하게, 그리고 마들렌 네 개를 주문해 보세요. 포인트를 적립하고 간편결제로 결제해요.",
+      "en": {
+        "title": "A Big Order for the Group",
+        "instruction": "You're taking drinks and snacks out for a group. Order three iced green tea lattes, less sweet, two lemonades in large cups, one hot decaf Americano, mild, and four madeleines. Save points and pay with mobile pay."
+      },
+      "goal": {
+        "items": [
+          {
+            "menu_id": "green_tea_latte",
+            "quantity": 3,
+            "options": {
+              "temp": "ice",
+              "sweetness": "less"
+            }
+          },
+          {
+            "menu_id": "lemonade",
+            "quantity": 2,
+            "options": {
+              "size": "large"
+            }
+          },
+          {
+            "menu_id": "decaf_americano",
+            "quantity": 1,
+            "options": {
+              "temp": "hot",
+              "shot": "light"
+            }
+          },
+          {
+            "menu_id": "madeleine",
+            "quantity": 4,
+            "options": {}
+          }
+        ],
+        "dine_option": "takeout",
+        "points": true,
+        "payment_method": "qr"
+      }
+    }
+  ]
+}

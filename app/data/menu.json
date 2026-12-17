@@ -1,0 +1,614 @@
+{
+  "_comment": "교육용 연습 메뉴(샘플). 미션·채점·시범·힌트가 모두 이 데이터를 기준으로 동작합니다. 옵션 값의 price는 추가 금액(원), 메뉴의 unit은 세는 단위(없으면 '잔')입니다. id·이름·값은 키오스크(haenaebom)와 같아야 합니다. 영어는 각 항목의 \"en\"에 둡니다(없으면 한국어 그대로). 카테고리·알레르기 이름은 맨 위 \"en\"에 있습니다.",
+  "option_defs": {
+    "temp": {
+      "label": "온도",
+      "question": "따뜻하게 드릴까요, 차갑게 드릴까요?",
+      "values": {
+        "hot": {
+          "label": "따뜻하게",
+          "adj": "따뜻한",
+          "en": {
+            "label": "Hot",
+            "adj": "Hot"
+          }
+        },
+        "ice": {
+          "label": "차갑게",
+          "adj": "차가운",
+          "en": {
+            "label": "Iced",
+            "adj": "Iced"
+          }
+        }
+      },
+      "en": {
+        "label": "Temperature",
+        "question": "Would you like it hot or iced?"
+      }
+    },
+    "sweetness": {
+      "label": "단맛",
+      "default": "normal",
+      "question": "단맛은 보통으로 드릴까요, 덜 달게 드릴까요?",
+      "values": {
+        "normal": {
+          "label": "보통",
+          "adj": "",
+          "en": {
+            "label": "Regular",
+            "adj": ""
+          }
+        },
+        "less": {
+          "label": "덜 달게",
+          "adj": "덜 단",
+          "en": {
+            "label": "Less sweet",
+            "adj": "Less Sweet"
+          }
+        }
+      },
+      "en": {
+        "label": "Sweetness",
+        "question": "Regular sweetness, or less sweet?"
+      }
+    },
+    "size": {
+      "label": "크기",
+      "default": "regular",
+      "question": "컵 크기는 어떻게 드릴까요?",
+      "values": {
+        "regular": {
+          "label": "보통 (레귤러)",
+          "adj": "",
+          "en": {
+            "label": "Regular",
+            "adj": ""
+          }
+        },
+        "large": {
+          "label": "크게 (라지)",
+          "adj": "",
+          "price": 500,
+          "en": {
+            "label": "Large",
+            "adj": ""
+          }
+        }
+      },
+      "en": {
+        "label": "Size",
+        "question": "What size cup would you like?"
+      }
+    },
+    "shot": {
+      "label": "커피 진하기",
+      "default": "normal",
+      "question": "커피는 보통으로 드릴까요?",
+      "values": {
+        "light": {
+          "label": "연하게",
+          "adj": "",
+          "en": {
+            "label": "Mild",
+            "adj": ""
+          }
+        },
+        "normal": {
+          "label": "보통",
+          "adj": "",
+          "en": {
+            "label": "Regular",
+            "adj": ""
+          }
+        },
+        "extra": {
+          "label": "진하게 (샷 추가)",
+          "adj": "",
+          "price": 500,
+          "en": {
+            "label": "Strong (extra shot)",
+            "adj": ""
+          }
+        }
+      },
+      "en": {
+        "label": "Coffee strength",
+        "question": "How strong would you like your coffee?"
+      }
+    },
+    "milk": {
+      "label": "우유",
+      "default": "whole",
+      "question": "어떤 우유로 드릴까요?",
+      "values": {
+        "whole": {
+          "label": "일반 우유",
+          "adj": "",
+          "en": {
+            "label": "Regular milk",
+            "adj": ""
+          }
+        },
+        "lowfat": {
+          "label": "저지방 우유",
+          "adj": "",
+          "en": {
+            "label": "Low-fat milk",
+            "adj": ""
+          }
+        },
+        "oat": {
+          "label": "오트 우유",
+          "adj": "",
+          "price": 500,
+          "en": {
+            "label": "Oat milk",
+            "adj": ""
+          }
+        }
+      },
+      "en": {
+        "label": "Milk",
+        "question": "Which milk would you like?"
+      }
+    },
+    "syrup": {
+      "label": "시럽",
+      "default": "none",
+      "question": "시럽을 넣어 드릴까요?",
+      "values": {
+        "none": {
+          "label": "넣지 않음",
+          "adj": "",
+          "en": {
+            "label": "No syrup",
+            "adj": ""
+          }
+        },
+        "vanilla": {
+          "label": "바닐라 시럽",
+          "adj": "",
+          "price": 500,
+          "en": {
+            "label": "Vanilla syrup",
+            "adj": ""
+          }
+        },
+        "hazelnut": {
+          "label": "헤이즐넛 시럽",
+          "adj": "",
+          "price": 500,
+          "en": {
+            "label": "Hazelnut syrup",
+            "adj": ""
+          }
+        }
+      },
+      "en": {
+        "label": "Syrup",
+        "question": "Would you like some syrup?"
+      }
+    },
+    "warm": {
+      "label": "데우기",
+      "default": "no",
+      "question": "따뜻하게 데워 드릴까요?",
+      "values": {
+        "no": {
+          "label": "그대로",
+          "adj": "",
+          "en": {
+            "label": "As it is",
+            "adj": ""
+          }
+        },
+        "yes": {
+          "label": "따뜻하게 데워서",
+          "adj": "따뜻하게 데운",
+          "en": {
+            "label": "Warmed up",
+            "adj": "Warm"
+          }
+        }
+      },
+      "en": {
+        "label": "Warming",
+        "question": "Would you like it warmed up?"
+      }
+    },
+    "honey": {
+      "label": "꿀",
+      "default": "none",
+      "question": "꿀을 넣어 드릴까요?",
+      "values": {
+        "none": {
+          "label": "넣지 않음",
+          "adj": "",
+          "en": {
+            "label": "No honey",
+            "adj": ""
+          }
+        },
+        "add": {
+          "label": "꿀 추가",
+          "adj": "",
+          "price": 500,
+          "en": {
+            "label": "Add honey",
+            "adj": ""
+          }
+        }
+      },
+      "en": {
+        "label": "Honey",
+        "question": "Would you like some honey?"
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "americano",
+      "name": "아메리카노",
+      "category": "커피",
+      "price": 3000,
+      "description": "에스프레소에 물을 더한 깔끔한 블랙커피예요. 설탕이나 우유가 들어가지 않아요.",
+      "allergens": [],
+      "caffeine": true,
+      "options": {
+        "temp": [
+          "hot",
+          "ice"
+        ],
+        "size": [
+          "regular",
+          "large"
+        ],
+        "shot": [
+          "light",
+          "normal",
+          "extra"
+        ],
+        "syrup": [
+          "none",
+          "vanilla",
+          "hazelnut"
+        ]
+      },
+      "en": {
+        "name": "Americano",
+        "description": "A clean black coffee: espresso with water. No sugar or milk."
+      }
+    },
+    {
+      "id": "decaf_americano",
+      "name": "디카페인 아메리카노",
+      "category": "커피",
+      "price": 3500,
+      "description": "잠을 깨우는 성분(카페인)을 거의 뺀 아메리카노예요.",
+      "allergens": [],
+      "caffeine": false,
+      "options": {
+        "temp": [
+          "hot",
+          "ice"
+        ],
+        "size": [
+          "regular",
+          "large"
+        ],
+        "shot": [
+          "light",
+          "normal",
+          "extra"
+        ],
+        "syrup": [
+          "none",
+          "vanilla",
+          "hazelnut"
+        ]
+      },
+      "en": {
+        "name": "Decaf Americano",
+        "description": "An Americano with almost all of the caffeine (the part that keeps you awake) taken out."
+      }
+    },
+    {
+      "id": "cafe_latte",
+      "name": "카페라떼",
+      "category": "커피",
+      "price": 3500,
+      "description": "에스프레소에 우유를 듬뿍 넣은 부드러운 커피예요. 달지 않아요.",
+      "allergens": [
+        "우유"
+      ],
+      "caffeine": true,
+      "options": {
+        "temp": [
+          "hot",
+          "ice"
+        ],
+        "size": [
+          "regular",
+          "large"
+        ],
+        "shot": [
+          "light",
+          "normal",
+          "extra"
+        ],
+        "milk": [
+          "whole",
+          "lowfat",
+          "oat"
+        ],
+        "syrup": [
+          "none",
+          "vanilla",
+          "hazelnut"
+        ]
+      },
+      "en": {
+        "name": "Café Latte",
+        "description": "A smooth coffee made with espresso and plenty of milk. Not sweet."
+      }
+    },
+    {
+      "id": "vanilla_latte",
+      "name": "바닐라라떼",
+      "category": "커피",
+      "price": 4000,
+      "description": "카페라떼에 바닐라 시럽을 넣은 달콤한 커피예요.",
+      "allergens": [
+        "우유"
+      ],
+      "caffeine": true,
+      "options": {
+        "temp": [
+          "hot",
+          "ice"
+        ],
+        "sweetness": [
+          "normal",
+          "less"
+        ],
+        "size": [
+          "regular",
+          "large"
+        ],
+        "shot": [
+          "light",
+          "normal",
+          "extra"
+        ],
+        "milk": [
+          "whole",
+          "lowfat",
+          "oat"
+        ]
+      },
+      "en": {
+        "name": "Vanilla Latte",
+        "description": "A sweet coffee: café latte with vanilla syrup."
+      }
+    },
+    {
+      "id": "green_tea_latte",
+      "name": "녹차라떼",
+      "category": "음료",
+      "price": 4000,
+      "description": "녹차 가루와 우유로 만든 달콤한 음료예요. 커피는 들어가지 않아요.",
+      "allergens": [
+        "우유"
+      ],
+      "caffeine": true,
+      "options": {
+        "temp": [
+          "hot",
+          "ice"
+        ],
+        "sweetness": [
+          "normal",
+          "less"
+        ],
+        "size": [
+          "regular",
+          "large"
+        ],
+        "milk": [
+          "whole",
+          "lowfat",
+          "oat"
+        ]
+      },
+      "en": {
+        "name": "Green Tea Latte",
+        "description": "A sweet drink made with green tea powder and milk. No coffee."
+      }
+    },
+    {
+      "id": "strawberry_latte",
+      "name": "딸기라떼",
+      "category": "음료",
+      "price": 4500,
+      "description": "딸기청과 우유로 만든 달콤한 음료예요. 차갑게만 나와요. 커피는 들어가지 않아요.",
+      "allergens": [
+        "우유"
+      ],
+      "caffeine": false,
+      "options": {
+        "temp": [
+          "ice"
+        ],
+        "sweetness": [
+          "normal",
+          "less"
+        ],
+        "size": [
+          "regular",
+          "large"
+        ],
+        "milk": [
+          "whole",
+          "lowfat",
+          "oat"
+        ]
+      },
+      "en": {
+        "name": "Strawberry Latte",
+        "description": "A sweet drink made with strawberry syrup and milk. Served iced only. No coffee."
+      }
+    },
+    {
+      "id": "lemonade",
+      "name": "레몬에이드",
+      "category": "음료",
+      "price": 4000,
+      "description": "레몬과 탄산수로 만든 새콤달콤한 음료예요. 차갑게만 나와요.",
+      "allergens": [],
+      "caffeine": false,
+      "options": {
+        "temp": [
+          "ice"
+        ],
+        "sweetness": [
+          "normal",
+          "less"
+        ],
+        "size": [
+          "regular",
+          "large"
+        ]
+      },
+      "en": {
+        "name": "Lemonade",
+        "description": "A sweet and tangy drink made with lemon and sparkling water. Served iced only."
+      }
+    },
+    {
+      "id": "chamomile",
+      "name": "캐모마일 차",
+      "category": "차",
+      "price": 3500,
+      "description": "꽃으로 우린 순한 차예요. 카페인이 없어 저녁에 드시기 좋아요. 따뜻하게만 나와요.",
+      "allergens": [],
+      "caffeine": false,
+      "options": {
+        "temp": [
+          "hot"
+        ],
+        "size": [
+          "regular",
+          "large"
+        ],
+        "honey": [
+          "none",
+          "add"
+        ]
+      },
+      "en": {
+        "name": "Chamomile Tea",
+        "description": "A gentle tea made from flowers. No caffeine, so it's good in the evening. Served hot only."
+      }
+    },
+    {
+      "id": "choco_cookie",
+      "name": "초코 쿠키",
+      "category": "디저트",
+      "unit": "개",
+      "price": 2500,
+      "description": "초콜릿 조각이 콕콕 박힌 바삭한 쿠키예요. 데우면 초콜릿이 말랑해져요.",
+      "allergens": [
+        "밀",
+        "우유",
+        "달걀"
+      ],
+      "caffeine": false,
+      "options": {
+        "warm": [
+          "no",
+          "yes"
+        ]
+      },
+      "en": {
+        "name": "Chocolate Chip Cookie",
+        "description": "A crunchy cookie full of chocolate chips. Warming it makes the chocolate soft."
+      }
+    },
+    {
+      "id": "croissant",
+      "name": "크루아상",
+      "category": "디저트",
+      "unit": "개",
+      "price": 3500,
+      "description": "버터 향이 고소한 겹겹이 빵이에요. 데우면 더 바삭해요.",
+      "allergens": [
+        "밀",
+        "우유"
+      ],
+      "caffeine": false,
+      "options": {
+        "warm": [
+          "no",
+          "yes"
+        ]
+      },
+      "en": {
+        "name": "Croissant",
+        "description": "A flaky, buttery pastry. Warming it makes it even crispier."
+      }
+    },
+    {
+      "id": "cheesecake",
+      "name": "치즈 케이크",
+      "category": "디저트",
+      "unit": "개",
+      "price": 4500,
+      "description": "부드럽고 진한 치즈 케이크 한 조각이에요. 차갑게만 나와요.",
+      "allergens": [
+        "밀",
+        "우유",
+        "달걀"
+      ],
+      "caffeine": false,
+      "options": {},
+      "en": {
+        "name": "Cheesecake",
+        "description": "A slice of soft, rich cheesecake. Served cold only."
+      }
+    },
+    {
+      "id": "madeleine",
+      "name": "마들렌",
+      "category": "디저트",
+      "unit": "개",
+      "price": 2000,
+      "description": "레몬 향이 살짝 나는 조개 모양 작은 빵이에요.",
+      "allergens": [
+        "밀",
+        "우유",
+        "달걀"
+      ],
+      "caffeine": false,
+      "options": {},
+      "en": {
+        "name": "Madeleine",
+        "description": "A small shell-shaped cake with a hint of lemon."
+      }
+    }
+  ],
+  "en": {
+    "categories": {
+      "커피": "Coffee",
+      "음료": "Drinks",
+      "차": "Tea",
+      "디저트": "Desserts"
+    },
+    "allergens": {
+      "우유": "Milk",
+      "밀": "Wheat",
+      "달걀": "Egg"
+    }
+  }
+}
